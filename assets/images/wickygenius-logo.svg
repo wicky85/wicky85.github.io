@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Wickygenius — Towards Virtual World</title>
+<desc id="desc">Elegant handwritten Wickygenius wordmark inside a rose-gold circular particle halo, with the tagline Towards Virtual World.</desc>
+<defs>
+  <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#f6b8ad" stop-opacity="0"/>
+    <stop offset=".72" stop-color="#e99d91" stop-opacity=".12"/>
+    <stop offset="1" stop-color="#f1b7a9" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="rose" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#ffd3c9"/><stop offset=".45" stop-color="#e68f86"/><stop offset="1" stop-color="#f6c0b1"/>
+  </linearGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="soft" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="12"/>
+  </filter>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Allura&amp;display=swap');
+    .word{font-family:'Allura','Brush Script MT','Segoe Script',cursive;font-size:142px;font-weight:400;letter-spacing:1px;fill:#fff7f3}
+    .tag{font-family:Arial,sans-serif;font-size:37px;font-weight:600;letter-spacing:17px;fill:#fff8f5}
+  </style>
+</defs>
+<rect width="1200" height="520" fill="#101010"/>
+<circle cx="600" cy="260" r="210" fill="url(#halo)"/>
+<circle cx="600" cy="260" r="211" fill="none" stroke="url(#rose)" stroke-width="3.4" opacity=".85" filter="url(#glow)"/>
+<circle cx="600" cy="260" r="204" fill="none" stroke="#f5b6a9" stroke-width="1" opacity=".35"/>
+<circle cx="600" cy="260" r="224" fill="none" stroke="#e9a094" stroke-width="1" opacity=".2" stroke-dasharray="1 8"/>
+<g fill="#f3a99b" filter="url(#glow)">
+  <circle cx="387" cy="120" r="3"/><circle cx="418" cy="87" r="2"/><circle cx="453" cy="67" r="3"/><circle cx="486" cy="49" r="2"/><circle cx="524" cy="39" r="3"/><circle cx="569" cy="31" r="2"/><circle cx="616" cy="30" r="3"/><circle cx="662" cy="43" r="2"/><circle cx="704" cy="57" r="3"/><circle cx="744" cy="82" r="2"/><circle cx="778" cy="112" r="3"/><circle cx="810" cy="149" r="2"/>
+  <circle cx="375" cy="165" r="2"/><circle cx="353" cy="205" r="3"/><circle cx="343" cy="249" r="2"/><circle cx="348" cy="303" r="3"/><circle cx="363" cy="351" r="2"/><circle cx="393" cy="392" r="3"/><circle cx="429" cy="430" r="2"/><circle cx="476" cy="462" r="3"/><circle cx="523" cy="478" r="2"/><circle cx="573" cy="485" r="3"/><circle cx="624" cy="484" r="2"/><circle cx="674" cy="472" r="3"/><circle cx="722" cy="451" r="2"/><circle cx="764" cy="418" r="3"/><circle cx="798" cy="380" r="2"/><circle cx="824" cy="335" r="3"/><circle cx="839" cy="289" r="2"/><circle cx="840" cy="241" r="3"/><circle cx="829" cy="195" r="2"/>
+</g>
+<g fill="#ffc8bc" opacity=".8">
+  <circle cx="400" cy="103" r="1.7"/><circle cx="435" cy="58" r="1.5"/><circle cx="472" cy="87" r="2.2"/><circle cx="500" cy="27" r="1.4"/><circle cx="547" cy="51" r="1.8"/><circle cx="590" cy="18" r="1.4"/><circle cx="642" cy="64" r="2"/><circle cx="690" cy="29" r="1.5"/><circle cx="725" cy="96" r="1.8"/><circle cx="766" cy="69" r="1.5"/><circle cx="801" cy="131" r="1.7"/>
+  <circle cx="367" cy="145" r="1.5"/><circle cx="330" cy="224" r="1.8"/><circle cx="326" cy="286" r="1.4"/><circle cx="381" cy="369" r="1.5"/><circle cx="408" cy="417" r="1.8"/><circle cx="457" cy="451" r="1.4"/><circle cx="501" cy="489" r="1.7"/><circle cx="555" cy="505" r="1.4"/><circle cx="613" cy="505" r="1.8"/><circle cx="685" cy="491" r="1.4"/><circle cx="741" cy="451" r="1.8"/><circle cx="790" cy="410" r="1.4"/><circle cx="852" cy="322" r="1.8"/><circle cx="861" cy="264" r="1.5"/><circle cx="846" cy="188" r="1.8"/>
+</g>
+<g fill="#fff0eb" opacity=".85">
+  <circle cx="358" cy="133" r="1.5"/><circle cx="389" cy="77" r="1.3"/><circle cx="461" cy="33" r="1.4"/><circle cx="531" cy="17" r="1.2"/><circle cx="681" cy="14" r="1.3"/><circle cx="752" cy="45" r="1.4"/><circle cx="822" cy="123" r="1.3"/><circle cx="866" cy="216" r="1.5"/><circle cx="865" cy="350" r="1.2"/><circle cx="806" cy="435" r="1.5"/><circle cx="711" cy="498" r="1.3"/><circle cx="476" cy="491" r="1.2"/><circle cx="374" cy="406" r="1.4"/><circle cx="326" cy="316" r="1.2"/>
+</g>
+<text x="600" y="271" text-anchor="middle" class="word" filter="url(#glow)">wickygenius</text>
+<text x="600" y="354" text-anchor="middle" class="tag">TOWARDS VIRTUAL</text>
+<text x="600" y="399" text-anchor="middle" class="tag">WORLD</text>
+</svg>
