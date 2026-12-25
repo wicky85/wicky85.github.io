@@ -128,3 +128,7 @@ body{background:#080a0d;color:#f5f7f7}
 .timeline-item li b{color:#e2e9e7;font-weight:700}
 .timeline-item .tag-row{flex-wrap:wrap;margin-top:20px}
 @media(max-width:680px){.skills-matrix{grid-template-columns:1fr}.skill-group{padding:20px}.timeline-item .tag-row{gap:5px;flex-wrap:wrap}}
+
+
+.skills-footnote{font-size:10px;color:#7d898b;line-height:1.8;margin:18px 0 0}
+.project-card .project-detail p{line-height:1.9}
